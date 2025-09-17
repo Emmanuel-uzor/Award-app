@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body, html{
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+            /* overflow-x: auto; */
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            padding: 0 50px;
+            background-color: black;
+            color: white;
+            align-items: center;
+            position: fixed;
+            left: 0;
+            right: 0;
+            /* backdrop-filter: blur(70px); */
+        }
+        ul{
+            display: flex;
+            gap: 50px;
+        }
+        ul li{
+            list-style-type: none;
+            font-size: 15px;
+            text-transform: capitalize;
+            text-overflow: ellipsis;
+        }
+        main{
+            place-self: center;
+            text-align: center;
+            padding: 200px 0;
+            background-color: brown;
+            width: 100%;
+            line-height: 50px;
+            background-image: url(/images/awards-background-edit-online.jpg);
+            background-position: center;
+            position: relative;
+            animation: slides 40s cubic-bezier(1, 0, 0, 11) infinite;
+            background-size: cover;
+            z-index: -1;
+
+        }
+        @keyframes slides {
+            0%{
+                background-image: url(/images/round-podium-bright-background.jpg);
+            }
+            50%{
+                background-image: url(/images/awards-background-edit-online.jpg);
+            }
+            80%{
+                background-image: url(/images/trophy-soccer-sport-cup.jpg);
+            }
+        }
+        main h1{
+            margin: 0;
+            color: white;
+            text-transform: capitalize;
+            /* mix-blend-mode: exclusion; */
+        }
+        button{
+            font-size: 15px;
+            padding: 10px 15px;
+            border-radius: 5px;
+            border: none;
+            background-color: rgb(28, 149, 153);
+            color: white;
+        }
+        #boss{
+            background-color: rgb(236, 236, 236);
+            width: 100%;
+            height: 100%;
+        }
+        #main, #main2{
+            padding-top: 70px;
+            place-self: center;
+            z-index: 100;
+            width: 100%;
+            /* background-color: burlywood; */
+        }
+        #main h1, #main2 h1{
+            font-size: 19px;
+            text-transform: capitalize;
+            margin-bottom: 30px;
+        }
+        #card, #card2{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        #card{
+            flex-wrap: nowrap;
+            scroll-snap-type:x mandatory;
+            scroll-snap-align: start;
+            overflow-x: auto;
+            scrollbar-width: none;
+            padding: 10px 0;
+        }
+        #card{
+            gap: 35px;
+        }
+        .cat, .cat2{
+            width: 300px;
+            /* border: 1px solid; */
+            padding: 20px;
+            box-shadow: 3px 3px 10px;
+            border-radius: 10px;
+        }
+        .cat h1, .cat2 h1{
+            width: 300px;
+            height: 120px;
+            background-color: aqua;
+        }
+        .cat2{
+            width: 250px;
+        }
+        .cat:nth-child(1) h1,
+        .cat2:nth-child(2) h2{
+            background-image: url(/images/images\ red.jpeg);
+        }
+        .cat:nth-child(2) h1,
+        .cat2:nth-child(3) h2{
+            background-image: url(/images/images2.jpeg);
+        }
+        .cat:nth-child(3) h1,
+        .cat2:nth-child(1) h2{
+            background-image: url(/images/japan.jpg);
+            background-size: cover;
+        }
+        .cat2:nth-child(4) h2{
+            background-image: url(/images/stage\ award.jpg);
+            background-size: cover;
+        }
+        .cat2 h2{
+            width: 250px;
+            height: 120px;
+            margin: 0;
+            background-color: blueviolet;
+        }
+        .cat h3, .cat2 h3{
+            font-size: 15px;
+        }
+        .cat p, .cat2 p{
+            font-size: 12px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <nav id="nav">
+        <h1>AwardMaster</h1>
+        <ul>
+            <li>home</li>
+            <li>about</li>
+            <li>award</li>
+            <li onclick="location.href='/bunch-2/registration.html'" style="cursor: pointer;">register</li>
+        </ul>
+    </nav>
+    <main id="mman">
+        <h1>welcome to awardmaster</h1>
+        <button>nominate or register now</button>
+    </main>
+    <div id="boss">
+        <div id="main">
+            <h1>award categories</h1>
+            <div id="card">
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat">
+                    <h1></h1>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="main2">
+            <h1>past ceremonies & and nominees</h1>
+            <div id="card2">
+                <div class="cat2">
+                    <h2></h2>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat2">
+                    <h2></h2>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat2">
+                    <h2></h2>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+                <div class="cat2">
+                    <h2></h2>
+                    <h3>Best innovation</h3>
+                    <p>Recognizing the most groundbreaking innovation in the industry.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+<script>
+    const main = document.getElementById("mman")
+    const nav = document.getElementById("nav")
+    
+    
+    window.addEventListener("scroll", function (params) {
+        const scrolly = window.scrollY
+        main.style.transform = `translateY(${scrolly * 0.6}px)`
+        // console.log(window.scrollY);
+        // console.log(window.scrollX);
+        
+    })
+
+    // Get the current date
+today = new Date();
+
+// Create a Date object for Christmas of the current year
+let cmas = new Date(today.getFullYear(), 11, 25);
+console.log(cmas);
+
+
+// Check if the current date is after December 25th
+if (today.getMonth() == 11 && today.getDate() > 25) {
+    // If true, set Christmas for the next year
+    cmas.setFullYear(cmas.getFullYear() + 1);
+}  
+
+// Calculate the difference in days between today and Christmas
+let one_day = 1000 * 60 * 60 * 24;
+
+// Log the number of days left until Christmas to the console
+console.log(Math.ceil((cmas.getTime() - today.getTime()) / (one_day)) +
+    " days left until Christmas!"); 
+
+</script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+            transition: .1s ;
+        }
+        body, html{
+            height: 100%;
+            width: 100%;
+            overflow-x: hidden;
+            background-color: grey;
+        }
+        #boss{
+            display: flex;
+            width: 100%;
+            flex-wrap: wrap;
+        }
+        img{
+            width: 50%;
+            height: 100vh;
+            object-fit: cover;
+            flex-grow: 1;
+        }
+        #form{
+            width: 50%;
+            height: 100vh;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-grow: 1;
+        }
+        .form-div{
+            place-self: center;
+        }
+        .form-div h1{
+            text-align: center;
+            text-transform: capitalize;
+            margin-bottom: 20px;
+        }
+        #form h1{
+            /* text-align: center; */
+            text-transform: capitalize;
+        }
+        #toggle{
+            display: inline-flex;
+            background-color: cornflowerblue;
+            justify-content: center;
+            gap: 1px;
+            padding: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #toggle p{
+            color: white;
+            text-transform: uppercase;
+            background-color: crimson;
+            padding: 7px 70px;
+            border-radius: 7px;
+        }
+        #toggle p:nth-child(2){
+            color: white;
+            text-transform: uppercase;
+            background-color: transparent;
+            padding: 7px 70px;
+            border-radius: 7px;
+        }
+
+        #toggle-div{
+            background-color: lightpink;
+            width: 100%;
+        }
+        #inputs{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        #inputs input{
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid grey;
+            outline: none;
+            transition: .5s ease-in-out;
+        }
+        .section-div{
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            /* gap: 5px; */
+        }                                   
+        #inputs label{
+            text-transform: capitalize;
+            font-size: 14px;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+        }
+        .sar{
+            top: -8px;
+            font-size: 14px;
+            background-color: grey;
+            padding: 0 5px;
+        }
+        #agree{
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 14px;
+        }
+        #agree input{
+            width: 15px;
+            height: 15px;
+            cursor: pointer;
+            accent-color: rgb(59, 59, 214);
+        }
+        button{
+            font-size: 15px;
+            padding: 10px 15px;
+            border-radius: 5px;
+            border: none;
+            background-color: crimson;
+            color: white;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div id="boss">
+        <img src="/images/awards-background-edit-online.jpg" alt="">
+        <div id="form">
+            <div class="form-div">
+                <h1>welcome to voltrex</h1>
+                    <div id="toggle">
+                        <p>signup</p>
+                        <p>log in</p>
+                    </div>
+                <div id="inputs">
+                    <div class="section-div">
+                        <label for="email">Email(login)</label>
+                        <input class="farnt" type="email" name="email">
+                    </div>
+                    <div class="section-div">
+                        <label for="password">password</label>
+                        <input class="farnt" type="password" name="password">
+                    </div>
+                    <div class="section-div">
+                        <label for="name">Firstname</label>
+                        <input class="farnt" type="text" name="name">
+                    </div>
+                    <div class="section-div">
+                        <label for="name2">Surname</label>
+                        <input class="farnt" type="text" name="name2">
+                    </div>
+                    <div class="section-div">
+                        <label for="phone">Phone</label>
+                        <input class="farnt" type="tel" name="phone" inputmode="numeric">
+                    </div>
+                    <div id="agree">
+                        <input type="checkbox">
+                        <p>I agree to the terms and conditions</p>
+                    </div>
+                    <button onclick="location.href='/bunch-2/zinc.html'">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const toggle = document.getElementById("toggle")
+        const p = toggle.getElementsByTagName("p")
+        const inputs = document.getElementById("inputs")
+        const sectionDiv = inputs.getElementsByClassName("section-div")
+        const sectionDiv2 = inputs.querySelectorAll(".farnt")
+        console.log(sectionDiv);
+        p[0].addEventListener("click", ()=>{
+            p[0].style.backgroundColor = "crimson"
+            p[1].style.backgroundColor = "cornflowerblue"
+            for(let i=2; i<sectionDiv.length; i++){
+                sectionDiv[i].style.display = "flex"
+            }
+            inputs.getElementsByTagName("button")[0].innerText = "Sign Up"
+        })
+        p[1].addEventListener("click", ()=>{
+            p[1].style.backgroundColor = "crimson"
+            p[0].style.backgroundColor = "cornflowerblue"
+            for(let i=2; i<sectionDiv.length; i++){
+                sectionDiv[i].style.display = "none"
+            }
+            inputs.getElementsByTagName("button")[0].innerText = "Log In"
+        })
+    
+        sectionDiv2.forEach((diqv)=>{
+                diqv.addEventListener("focusin", (e)=>{
+                    diqv.previousElementSibling.style.top = "-8px"
+                    diqv.previousElementSibling.style.fontSize = "12px"
+                    diqv.previousElementSibling.style.backgroundColor = "white"
+                    diqv.previousElementSibling.style.padding = "0 5px"
+                })
+                
+                diqv.addEventListener("focusout", (e)=>{
+                if (diqv.value == "") {
+                    diqv.previousElementSibling.style.top = "10px"
+                    diqv.previousElementSibling.style.fontSize = "14px"
+                    diqv.previousElementSibling.style.backgroundColor = "white"
+                    diqv.previousElementSibling.style.padding = "0"
+                }else{
+                    diqv.previousElementSibling.style.top = "-8px"
+                    diqv.previousElementSibling.style.fontSize = "12px"
+                    diqv.previousElementSibling.style.backgroundColor = "white"
+                    diqv.previousElementSibling.style.padding = "0 5px"
+                }
+            })
+
+        })
+    </script>
+</body>
+</html>
